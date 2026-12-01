@@ -8,11 +8,20 @@
 [![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
 [![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/audit_jira_blueprint.py)
-[![Harnesses: Universal](https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Gemini%20%7C%20Cursor%20%7C%20Windsurf%20%7C%20Codex-purple.svg)](#-quickstart-60-second-install)
 [![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
-[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#-validation--quality-gates)
+
+<p align="center">
+  <a href="#-quickstart-30-second-install">Quickstart</a> &middot;
+  <a href="#-capabilities-at-a-glance">Capabilities</a> &middot;
+  <a href="#-system-architecture">Architecture</a> &middot;
+  <a href="#-trigger-to-output-matrix">Workflows</a> &middot;
+  <a href="#-standalone-cli-auditor--deck-generator">CLI Tools</a> &middot;
+  <a href="#-community--governance">Contributing</a>
+</p>
 
 ![jira-onboarding demo](assets/demo.gif)
+
+<sub>Visual demonstration recorded with Charm VHS from <a href="assets/demo.tape"><code>assets/demo.tape</code></a></sub>
 
 </div>
 
@@ -22,7 +31,7 @@
 
 ---
 
-## Capabilities at a Glance
+## ⚡ Capabilities at a Glance
 
 <table><tbody><tr valign="top">
 <td width="33%">
@@ -60,9 +69,43 @@ Deterministic validation and Cadrage presentation:
 
 ---
 
+## 📐 System Architecture
+
+`jira-onboarding` operates as a 4-stage pipeline translating operational constraints into validated Atlassian topologies and executive deliverables:
+
+```mermaid
+flowchart TD
+    subgraph INTAKE["1. Socratic Discovery & Intake"]
+        A["Architect Request"] --> B["SKILL.md (Intake Protocol)"]
+        B --> C["Operational Diagnostic Interview"]
+        C --> D[".agents/jira-context.md (Registry & Visas)"]
+    end
+
+    subgraph BLUEPRINT["2. 7-Layer Blueprinting Engine"]
+        D --> E["references/jira-architecture-rubric.md"]
+        E --> F["7-Layer Blueprint Compiler"]
+        F --> G["docs/jira-architecture-blueprint.md"]
+    end
+
+    subgraph AUDIT["3. Static Verification Gate"]
+        G --> H["scripts/audit_jira_blueprint.py"]
+        H --> I{"Deterministic Gate"}
+        I -->|"Violations / Forbidden Terms"| J["Remediate Architecture Spec"]
+        J --> H
+    end
+
+    subgraph DELIVER["4. Deliverable Generation"]
+        I -->|"Pass (Exit Code 0)"| K["scripts/generate_jira_deck.py"]
+        I -->|"Pass (Exit Code 0)"| L["Audited Markdown Specification"]
+        K --> M["Executive Presentation (deliverables/jira-cadrage.pptx)"]
+    end
+```
+
+---
+
 ### ⚡ Harness Compatibility Matrix
 
-🔑 **Zero External Dependencies** · 🤖 **Universal Agent Load Contract**
+🔑 **Zero External Dependencies** &middot; 🤖 **Universal Agent Load Contract**
 
 ```text
 ╭─ Harness Compatibility · jira-onboarding ────────────────────────────────────────────╮
@@ -77,50 +120,51 @@ Deterministic validation and Cadrage presentation:
 
 ---
 
-## 🚀 Quickstart (60-Second Install)
+## 🚀 Quickstart (30-Second Install)
 
-Install `jira-onboarding` into your agent environment with a single command (requires only `git` and Python 3.9+; zero `pip` packages for auditing):
+Install `jira-onboarding` into your agent environment with a single command (requires only `git` and Python 3.9+; zero external runtime dependencies):
 
-### Google Antigravity
+### Primary Agent Environments
+
 ```bash
+# Google Antigravity
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git ~/.gemini/config/skills/jira-onboarding
-```
 
-### Claude Code
-```bash
+# Claude Code
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git ~/.claude/skills/jira-onboarding
-```
 
-### Gemini CLI
-```bash
+# Gemini CLI
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git ~/.gemini/skills/jira-onboarding
 ```
 
-### Cursor (Project Workspace)
+<details>
+<summary><strong>Cursor, Windsurf & Codex Install (Click to expand)</strong></summary>
+
 ```bash
+# Cursor (Project Workspace)
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git .cursor/skills/jira-onboarding
-```
 
-### Windsurf (Project Workspace)
-```bash
+# Windsurf (Project Workspace)
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git .windsurf/skills/jira-onboarding
-```
 
-### OpenAI Codex CLI
-```bash
+# OpenAI Codex CLI
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git .agents/skills/jira-onboarding
 ```
 
+</details>
+
 <details>
-<summary><strong>Universal Multi-Harness Symlink Setup</strong></summary>
+<summary><strong>Universal Multi-Harness Symlink Setup (Click to expand)</strong></summary>
 
 For developers running multiple coding agents simultaneously:
+
 ```bash
 git clone --depth 1 https://github.com/agent-skills/jira-onboarding.git ~/.agent-skills/jira-onboarding && \
   for d in ~/.gemini/config/skills ~/.claude/skills ~/.gemini/skills ~/.codex/skills; do \
     mkdir -p "$d" && ln -sfn ~/.agent-skills/jira-onboarding "$d/jira-onboarding"; \
   done
 ```
+
 </details>
 
 ---
