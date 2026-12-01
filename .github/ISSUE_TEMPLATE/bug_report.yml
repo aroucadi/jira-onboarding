@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a broken rule, unexpected audit error, or Jira pattern failure
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting an issue! Please ensure you have checked existing open issues first.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and Agent Harness (e.g. Windows 11, Python 3.12, Google Antigravity / Claude Code)
+      placeholder: "e.g. Windows 11, Python 3.12, Google Antigravity"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: What command did you run, and what was the input blueprint?
+      placeholder: "1. Run `python scripts/audit_jira_blueprint.py docs/my-blueprint.md`\n2. See unexpected output..."
+    validations:
+      required: true
+  - type: textarea
+    id: actual_output
+    attributes:
+      label: Actual Output / Traceback
+      description: Paste the terminal output, error message, or JSON report.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected_output
+    attributes:
+      label: Expected Behavior
+      description: What should have happened instead?
+    validations:
+      required: true

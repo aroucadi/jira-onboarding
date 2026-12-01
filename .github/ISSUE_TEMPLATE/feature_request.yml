@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest a new Jira architecture pattern, audit validator, or deck layout
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please describe the feature you would like to see in `jira-onboarding`.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Friction Point
+      description: What enterprise Jira governance problem or architect friction mode does this feature address?
+      placeholder: "When onboarding teams under compliance regulation X, teams face..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Describe your proposed CLI flag, audit check, or blueprint pattern.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any other workarounds or alternative designs you have considered?
