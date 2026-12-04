@@ -1,29 +1,27 @@
-<div align="center">
+![jira-onboarding banner](assets/banner-v2.svg)
 
-# 🏛️ jira-onboarding
+# jira-onboarding
 
-<h4>Enterprise Jira onboarding architectures, 7-layer blueprints, and executive Cadrage presentations</h4>
+> Enterprise Jira solution architecture, 7-layer blueprints, and MOA/MOE governance for regulated engineering teams. · **7 BLUEPRINT LAYERS** · 3 AUDIT GATES · **100% REGULATED FIT** · 7-LAYER JIRA BLUEPRINT · REGULATED BANKING MOA/MOE.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/audit_jira_blueprint.py)
-[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
 <p align="center">
-  <a href="#-quickstart-30-second-install">Quickstart</a> &middot;
-  <a href="#-capabilities-at-a-glance">Capabilities</a> &middot;
-  <a href="#-system-architecture">Architecture</a> &middot;
-  <a href="#-trigger-to-output-matrix">Workflows</a> &middot;
-  <a href="#-standalone-cli-auditor--deck-generator">CLI Tools</a> &middot;
-  <a href="#-community--governance">Contributing</a>
+  <a href="https://github.com/aroucadi/jira-onboarding/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-2563eb?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/jira-onboarding/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-38bdf8?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/jira-onboarding">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
 </p>
 
-![jira-onboarding demo](assets/demo.gif)
-
-<sub>Visual demonstration recorded with Charm VHS from <a href="assets/demo.tape"><code>assets/demo.tape</code></a></sub>
-
-</div>
+---
 
 > ⚡ **Core Operating Axiom:** Never jump to conclusions. Never prescribe a Jira project type, issue hierarchy, or workflow until operational boundaries, compliance visas, and reporting horizons are explicitly diagnosed.
 
