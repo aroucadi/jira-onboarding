@@ -40,7 +40,7 @@
 
   <!-- Top Metadata Row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">JIRA-ONBOARDING / MAIN / ENTERPRISE JIRA ARCHITECTURE & REGULATED MOA/MOE GOVERNANCE</text>
+    <text x="80" y="52" class="dim">JIRA-ONBOARDING / MAIN / ENTERPRISE JIRA ARCHITECTURE &amp; REGULATED MOA/MOE GOVERNANCE</text>
     <text x="1840" y="52" text-anchor="end" class="muted">github.com/aroucadi/jira-onboarding</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
@@ -48,11 +48,13 @@
   <!-- Logo Mark Reticle -->
   <g transform="translate(80 172) scale(1.4)" filter="url(#glow)">
     
-  <circle cx="50" cy="50" r="42" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-  <circle cx="50" cy="50" r="32" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4 4"/>
-  <polygon points="50,18 56,44 50,40 44,44" fill="#2563eb"/>
-  <polygon points="50,82 56,56 50,60 44,56" fill="#38bdf8"/>
-  <circle cx="50" cy="50" r="5" fill="#f7f7fb"/>
+  <rect x="18" y="18" width="64" height="64" rx="4" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="18" y1="38" x2="82" y2="38" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="18" y1="58" x2="82" y2="58" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="38" y1="18" x2="38" y2="82" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="58" y1="18" x2="58" y2="82" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="28" y="28" width="20" height="20" fill="#2563eb" opacity="0.4"/>
+  <rect x="48" y="48" width="24" height="24" fill="#38bdf8" opacity="0.6"/>
 
   </g>
 
@@ -107,7 +109,7 @@
       <text x="24" y="116" class="muted">Automated executive PowerPoint deck creation</text>
       <text x="600" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="96" class="white" font-weight="800" letter-spacing="1.5">TRANSITION VISAS</text>
-      <text x="624" y="116" class="muted">Strict validator & post-function transition rules</text>
+      <text x="624" y="116" class="muted">Strict validator &amp; post-function transition rules</text>
       <text x="1200" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="96" class="white" font-weight="800" letter-spacing="1.5">JSM / ASSETS MAPPING</text>
       <text x="1224" y="116" class="muted">Enterprise CMDB and service catalog integration</text>
@@ -148,7 +150,7 @@
     <line x1="0" y1="34" x2="1760" y2="34" stroke="#202230"/>
     <text x="24" y="58" font-size="13" font-weight="800" fill="#2563eb">&gt;</text>
     <text x="48" y="58" font-size="13" class="white">python3 audit_jira_spec.py specs/cadrage.md</text>
-    <text x="560" y="58" font-size="12" class="dim"># Regulated Jira governance & blueprint audit</text>
+    <text x="560" y="58" font-size="12" class="dim"># Regulated Jira governance &amp; blueprint audit</text>
     <text x="1736" y="58" font-size="12" text-anchor="end" fill="#2563eb" font-weight="800">ARCHITECTED FOR AUDIT</text>
   </g>
 </svg>
